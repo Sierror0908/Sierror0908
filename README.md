@@ -20,7 +20,7 @@
 | :--- | :--- | :--- |
 | [**BiliDropsHelper**](https://github.com/Sierror0908/BiliDropsHelper) | 轻量、省心的多账号 B 站直播掉宝桌面助手，Windows 绿色单文件双击即用，支持自动发现任务、达标自动领奖与多渠道推送（[下载最新版](https://github.com/Sierror0908/BiliDropsHelper/releases/latest)） | `Rust` `Tauri v2` `TypeScript` |
 | [**WinNetManager**](https://github.com/Sierror0908/WinNetManager) | Windows 统一网络治理、冲突诊断与可选零驱动进程 TUN 旁路桌面工具（改前自动快照回滚） | `Rust` `WebView2` |
-| [**WPU-calculator**](https://github.com/Sierror0908/WPU-calculator) | 水性聚氨酯（WPU）实验室配方计算器与电子记录本，支持 R 值 / 硬段含量 / 固含量与参数热图（[在线使用](https://wpu-calculator.vercel.app)） | `HTML` `JavaScript` |
+| [**WPU-calculator**](https://github.com/Sierror0908/WPU-calculator) | 水性聚氨酯（WPU）实验室配方计算器与电子记录本，支持 R 值 / 硬段含量 / 固含量与参数热图（[在线使用](https://eln.sierror.top)） | `HTML` `JavaScript` |
 | [**BPA-Trend-China-RF**](https://github.com/Sierror0908/BPA-Trend-China-RF) | 基于随机森林的中国人群尿液 BPA 水平时空建模与分析 | `Python` `ML` |
 
 ---
