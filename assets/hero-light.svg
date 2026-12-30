@@ -1,0 +1,66 @@
+<svg width="840" height="272" viewBox="0 0 840 272" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">硅谬 Sierror</title>
+  <desc id="desc">硅谬 Sierror — Nordic minimalist kinetic profile header.</desc>
+  <defs>
+    <linearGradient id="arcTail" x1="0" y1="-88" x2="74.63" y2="-46.63" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#136b70" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#136b70" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#136b70" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leftRail" x1="0" y1="78" x2="0" y2="194" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dfe3e8" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#dfe3e8" stop-opacity="1"/>
+      <stop offset="0.8" stop-color="#dfe3e8" stop-opacity="1"/>
+      <stop offset="1" stop-color="#dfe3e8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @font-face { font-family: 'SiSerifSC'; font-style: normal; font-weight: 600; unicode-range: U+7845; src: url(data:font/woff2;base64,d09GMgABAAAAAAPEABIAAAAAB2AAAANkAAIAxQAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeGyAcQgZgP1NUQVQqADQRCAqCTIIqATYCJAMGCwYABCAFg3wHIAwHFyQYBhv8BQguB2xjFNoPkTjjVlQq9VyuGRHl5DXbjzPxwL9e331JvjLzsUZpu1p364qnt6ttwQpqxfn5ufZ2iNmp/A1xTeczPwsRqXhI0FxKJFM6yJD7FnOcaRM306iofZ7YGudt20jbC0u7LBtLi9b/+7eFzOC1EvHvQsTVf1OnatagbJD8eUATtNDYnRpLiz3vBskVLEC1ghRoDYI1hLe6qYoWPGQRCRJcKX57/j2lIMhaADBDtvxefRY2wD5zvSZAz9wVJA8986ZLLNgXTpciYF80PSFBj1wQSdRm5XYuH8QSWeXV2xXnQhwPBkJOicqy58+koimb+G/CMDRZlGL1/VAzqwHywM3wun5SNbXC4hblSyCXA7R8FyP3oAhFKELRIOQyCZL4XTRODtHuVQQDO8MURGgFIiApCnXqu+VpGPlkm5ml5CTZGlqBwPGlPkdduYKgUEBFGGoyrJ3LJDAMkQChfDQOIEKMirIEVJStLpBIBNb1/0Wz4zoEiMOuWuqymgRZLAR2kGH1bJopwMmZNEmKixYWb2/v3l370+woUqsun2vauCUTRx/G1igdpWBzqxs2ndmxGXh0juKAhox0XE8mpuNyZ1kdbTt1V5hOeKLL9Zjise2bPUJLQcODMhq9arRHO3vxf8q86oqCD09uKyr6b+nkn22rgsLzZV2R//Dv1rLAp5prU1RLPrYXpf/smtLwW1r/BW74J/nExdaabhlcLC4ILvil1HZ1w+t3b9fsQ+fbtfpDa9Krqf06nc9r4oNqpSXzr+75vetBF5r1+wIERB78pqZPLRv4BsTxR3g9HLsO+OAUaciN8bO4K5AvAoFk6//XHCXVlEt5AbyOEH80SwMMkYWKQQCLiqyQJSRFGAcYCJrZAZESO0FsiONsooI8U/yp+RqFHk0hyIYlbNfyysMGTjEuRgQE181nkwgdjEbFyaJINtuJkZCg6BMQkJ5Sv4hqMW2MTBTggpdmJciM1pE0LIrtc5zRpIwETcQCFo2RsIZESxJEaAh+CNKu37Rly6b1e4fmmrHvn/1GTVg2ZtIWkkbHkkmMIbN8ZuD6MWQJMa05xQjnn/v7iSJ45GimkDJIr9F18UPXpdtIBq+/nIg1RiaIywJyF7QAsy6HHKez9wllsK+zn85scyO5QLBLoTkAAA==) format('woff2'); }
+    @font-face { font-family: 'SiSerifSC'; font-style: normal; font-weight: 600; unicode-range: U+8C2C; src: url(data:font/woff2;base64,d09GMgABAAAAAARsABIAAAAACGAAAAQMAAIAxQAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeGyAcQgZgP1NUQVQqADQRCAqETINwATYCJAMGCwYABCAFg3wHIAwHFyQYBhvCBlEUEaD4SEy3PciRSzgwEiMRiMEYrHHxNh4+x9D3kxSIHeD5qnaAdgoIXO1QeQJfYeZmx+dRLcN/p75KvoJJYVxTkJrxtc3/5fTGGCD3nx/oHVq0F9dpg9s2JlhAgaa9bGw6SwM84Qgp25baKgcjKKRFiBzSb5//AimEdhcBnISpcXOXnhngPhUZ5ANkzgW5egOZ87CfJ+C+BPvBgPsyHOIHZGCDpJjEiV+VRpAV7XrRypBrN3I+CIiaoRiEeeGUmzOthvw2YRdB/r5+oc7CECNrDtmJMXx/nFbjmKGFXcNVoFbAtL1B6RgUQiEUQqFNEAJ2qOSfyQoW6dGkAfsH4yixkABSJ5maDdp92FATKD0RLGdzQM2gbAczIPDCn85NwxZCs0C/fm8c+r1zHiFoaEgCojf+HAkZ/TBEkzFNw2UseLJYq2S7dSogE5tSF+I+Bb2AD/gHwzq9d2JiAvzxTSIiTEx8YnxCzODO09NTScqWHtqtszMFnpmTEzPq6fPzcwHzkhaL9vNzBFXHiV4FpcXqbm9FC3fVEr/Tg+mSNk3XkhLqHX+aPqdNc437ZEYsE6XsoChHWijRE1pG8PExnAgDLRTAHzVTObvAdIXrJNKRC91MsbKmg9KiuxoNg+F+gpMG4IfN5ulgQscId9XQEr95+0TgdoUJjzMrimpUMOZFqygQCevzFbv56aeq6FDHvLFWNtJWGIEPkOO1ZPay0KG1Y/0qX2wsG8J2Bv2ygKn63glETgRojrjrMzpwYdqPmitWsK/R4Fon48xeCETewPFVUt+/31VpGFI2arAk2tP31uWsGsut6HlQJTqwdruqaZ609P41lRrSmhVwJzDOY//n5+UEnHpt1SXkFvExqumISfSRoNdG7VV6wsj6Z4k5YMB0kWMHmL7k9B7baArbIL5E/pLW0LTM4Zey2zVmLc71RbYpeRx8I+khmjFRk/RWjhC0MhTHGtAU/iZor+rg/cmGiu//n6kvBwgkOwg7xm1HEuTv5px/wuf1hhn4YZPshq4+yx+zBqBRAkHZ/v9E/mkEdT4ScCb26dOSCGl80Oue3K+1uAlDlBYcARYgrLICSacHIDukbLUYQYOjXqxGi6HSFaE9rvK7vUgjCi8UPqzEQERJE6p+xUhgpcyFP2euWPHyECJEADkiAw33hMFXeGFH8edLBB9scC6EP1amXAXx5EYZVX1OXYQQQWB6PLnj/Zpw5S6UD1gQMcIgEHEImgwZcgkBTtVYdRcaRlCmxpCKRbbguj+YJ39+WCPGhWgRheCBz6FMmTCBRBNqHMEXzJsrZ9ymegRXUFYKtrjTPEuuC9g04ys/pcKfDxcYQH1tXT/3Lmrqs/JUdEP79a/9y4U6jzcvICIpOw8AAA==) format('woff2'); }
+    @font-face { font-family: 'SiSerifEN'; font-style: italic; font-weight: 400; src: url(data:font/woff2;base64,d09GMgABAAAAAATAABAAAAAACJgAAARkAAIDVAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgTwcNgZgP1NUQVRaAFQRCAqEbIQqATYCJAMYCw4ABCAFhC4HIAwHGy4HyC4KY2PW2ENsDBFDI40F5Dr6+8R2EVQ6qZ4VlC37CPmJKCSSH4lTxowpe82Xlz+FnBWCpQsqqtKXner4SZ6ME3Fzabg0wD+sa1veZRxQoInEkkEBJV+JDAez/c/l9IbQ4VUfm0Ap3pzYmHTYOwrHxssoL12DlkaBjAW+AC2LuRE9/QZYfdqTJxPoApIQCiFQmcsucKNNyutB7FH7wxGQLhiaTxgeiCMP5kdAODVCrq2GeHMSWpINBGMr7UIUqFdzrqWLetbW8zojKIEFe23/QnrBgzMPnOKHgPhQnhwE4ifEiXU0hzxNjqWgIJ0fuFvzuy3jF5TGPrThBVIqUlkU7ZQjoIvddNuqIjDNjvh8zv9fkM+JWYCANDzdwnhBQmjJMFgQZgs87lAGBhQcdxBkAkpx+NE9QwGVpDSUUBBSDIqlQHoREEKK0foBIT1dJUxQNfgvgq0H6GpJcjsisTh801B7rHVT13dVVwgUE6Jp9JMqwRybFj4mhgMgB4QkSWLxhBikb9IgpGH+s4nelU79tDsXPKfe4ff17Yb1fGvLP031i1Xv+MvV+TdC/dhb8tpHH6k/xHxqmLFsw1VVV65VLy7lq9SvYo/EbEOtke70S6NnStfLA+y4Y1TTmjXRO11V4zrNV268UX1f54Iz0xR7P7Tz90dvwwPW2ae+905RsS2rKVvc4YL7i8IflX2ofuy5Pa/ZUFduYZz6ziPPy6iXziltVn/UA3w4fqfIr9ubHyDVeKTSX2Mi5V5MX1RdYMvNq+54V7l3ucXSOESUW+szX48ft2pudsbnOZNeHTpLsu2Ec7I91jyv3OfsgAT40V6yG6pvLVSnd+OtRSWdSqurwG7Ul7ZNN9WLIoOr9ZYVGYlStGR1Yqq3TDxtrK1Vqs/HhA9Gj06VubMrxsH69vR7pqVMrddKzwyLDhnVN7vPvBMbrpc5VRY7oh0/wKnMri2V584a8XX0kJ+3Jab/Hy33oB/bOx9BMerUbqy1sKRL6TA0KLStpaqUTrStoKRLLZSdm5GfWRu90+QyF1YiM9G689EufN5pl6HK4NzxOeHzjg1eUk2fVfAKnTmeK2LU4v/DFWDNEmab5NTeAARSttOGUVckdMWt/qcVlH0PX9WPHny3xxmUsObfpEj/JKUEgh9jp91GkP/oFZ6PkFz2fqczjRcWv5gVBGdyUsUTswWgtBhSW4zqulom8jaepoQw2GlIul6HzFLPIDcxoqEwMrBAaXwUB0WhG4dBqYqj9QrHlDBIbJx66aNFx4VgQ5xRU3gsGgNCaBG0tBD1GCREJQ7EQVTjcQaQ+kAIjzEQg8PzQ8gxIGiUnxUOR2NBjDG9MH04w3AjsASFK7eF/HBDekCsESgaj0QahOq7Wv8hQ1h9FFdJ1SH7E5QSrveMbqaFIWjo2BSpUqWIbYVoPFBeH9iNWLWxL+XHXrgDOaI5bK4J+blUSbL6Qbm2J0Ube7TKH53iDR/0siCaS+MWIvez0Zz1/CIAAA==) format('woff2'); }
+    .f-zh { font-family: 'SiSerifSC', 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', serif; }
+    .f-en { font-family: 'SiSerifEN', 'Noto Serif', Georgia, serif; }
+    .rise { animation: rise .95s cubic-bezier(.22,1,.36,1) both; }
+    .fade { animation: fade 1s ease-out .12s both; }
+    .ring-cw { transform-origin: 0px 0px; animation: cw 29s linear infinite; }
+    .ring-ccw { transform-origin: 0px 0px; animation: ccw 19s linear infinite; }
+    @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes cw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes ccw { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      .rise, .fade, .ring-cw, .ring-ccw { animation: none !important; }
+    }
+  </style>
+
+  <g class="rise">
+    <line x1="112" y1="78" x2="112" y2="194" stroke="url(#leftRail)" stroke-width="1"/>
+    <text x="138" y="122" class="f-zh" fill="#121417" font-size="48" font-weight="600" letter-spacing="0.1em">硅谬</text>
+    <text x="139" y="170" class="f-en" fill="#3d444d" font-size="33" font-style="italic" font-weight="400" letter-spacing="0.02em">Sierror</text>
+  </g>
+
+  <g transform="translate(592 136)" class="fade">
+    <circle r="88" stroke="#dfe3e8" stroke-width="0.9"/>
+    <g stroke="#c2c8d1" stroke-width="0.9" stroke-linecap="round">
+      <line x1="0" y1="-88" x2="0" y2="-92.5"/>
+      <line x1="88" y1="0" x2="92.5" y2="0"/>
+      <line x1="0" y1="88" x2="0" y2="92.5"/>
+      <line x1="-88" y1="0" x2="-92.5" y2="0"/>
+    </g>
+    <g class="ring-cw">
+      <circle cx="12" cy="0" r="60" stroke="#8a939e" stroke-width="0.85" opacity="0.46"/>
+      <circle cx="72" cy="0" r="2.7" fill="#ffffff" stroke="#8a939e" stroke-width="1.2"/>
+    </g>
+    <g class="ring-ccw">
+      <path d="M 0 -88 A 88 88 0 0 1 74.63 -46.63" stroke="url(#arcTail)" stroke-width="1.65" stroke-linecap="round"/>
+      <circle cx="0" cy="-88" r="3.2" fill="#136b70"/>
+    </g>
+    <g transform="scale(0.96 -0.96)" fill="#121417" stroke="#121417">
+      <line x1="-18" y1="6" x2="6" y2="18" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <line x1="-18" y1="-18" x2="6" y2="-6" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <line x1="18" y1="6" x2="18" y2="-18" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <circle cx="-6" cy="0" r="3.5" stroke="none"/>
+      <circle cx="18" cy="18" r="3.6" fill="#136b70" stroke="none"/>
+    </g>
+  </g>
+</svg>
